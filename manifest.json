@@ -1,1 +1,1 @@
-{"name":"Personal Life OS 2027","short_name":"Life OS","start_url":"./","display":"standalone","background_color":"#f4f5ef","theme_color":"#526b56","icons":[{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
+{"name": "Personal Life OS 2027", "short_name": "Life OS", "start_url": "./", "display": "standalone", "background_color": "#f9f3ea", "theme_color": "#17320b", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
